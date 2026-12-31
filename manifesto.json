@@ -1,0 +1,122 @@
+{
+  "file": "Vertice-Godot-0.41.zip",
+  "size": 70338805,
+  "sha256": "050fa027299e1986906d58e77bfd6cee1873b3a2940b7d3437b5664cb381aae0",
+  "parts": [
+    {
+      "file": "partes/Vertice-Godot-0.41.zip.part01",
+      "size": 3145716,
+      "git_blob_sha": "48114f5daa35cfc75ab1eff66be8a00f544a85d3"
+    },
+    {
+      "file": "partes/Vertice-Godot-0.41.zip.part02",
+      "size": 3145716,
+      "git_blob_sha": "b5931252755f3fa7ced385dd6d7ceee53a52f903"
+    },
+    {
+      "file": "partes/Vertice-Godot-0.41.zip.part03",
+      "size": 3145716,
+      "git_blob_sha": "ece8626edd6ba492e45ac434d8bd048f3a4e06e8"
+    },
+    {
+      "file": "partes/Vertice-Godot-0.41.zip.part04",
+      "size": 3145716,
+      "git_blob_sha": "ef46f7d36b7dd175157beef6366845a09fbfa60b"
+    },
+    {
+      "file": "partes/Vertice-Godot-0.41.zip.part05",
+      "size": 3145716,
+      "git_blob_sha": "0efabcc1855aa95e0cad80c80999f3bf795630e9"
+    },
+    {
+      "file": "partes/Vertice-Godot-0.41.zip.part06",
+      "size": 3145716,
+      "git_blob_sha": "e8b11368b4558660344e3540fefa63bbb558fc83"
+    },
+    {
+      "file": "partes/Vertice-Godot-0.41.zip.part07",
+      "size": 3145716,
+      "git_blob_sha": "b6fab2a651956e96c28595abc7de5afe1b89a561"
+    },
+    {
+      "file": "partes/Vertice-Godot-0.41.zip.part08",
+      "size": 3145716,
+      "git_blob_sha": "58ab96232a631c63593555a1bf47fd9c0649751c"
+    },
+    {
+      "file": "partes/Vertice-Godot-0.41.zip.part09",
+      "size": 3145716,
+      "git_blob_sha": "f4de340ead8f987cf9e9395bbc22664aa9a7ce2d"
+    },
+    {
+      "file": "partes/Vertice-Godot-0.41.zip.part10",
+      "size": 3145716,
+      "git_blob_sha": "364558e0bf8b37292f89f6f28f1e448dfada3b3d"
+    },
+    {
+      "file": "partes/Vertice-Godot-0.41.zip.part11",
+      "size": 3145716,
+      "git_blob_sha": "9691fe1ba568fbeeaf017e7cf6b8505108152c38"
+    },
+    {
+      "file": "partes/Vertice-Godot-0.41.zip.part12",
+      "size": 3145716,
+      "git_blob_sha": "65859fec43083d00bacad079441c8400c681a2d5"
+    },
+    {
+      "file": "partes/Vertice-Godot-0.41.zip.part13",
+      "size": 3145716,
+      "git_blob_sha": "fb156fb9b1dc7ad517eac8fd0bb22ac83a29f5df"
+    },
+    {
+      "file": "partes/Vertice-Godot-0.41.zip.part14",
+      "size": 3145716,
+      "git_blob_sha": "21c9fae9caae46b79b11fbe4d0120435688c1f2d"
+    },
+    {
+      "file": "partes/Vertice-Godot-0.41.zip.part15",
+      "size": 3145716,
+      "git_blob_sha": "228401205ec4ec706d714cbfd6d41c3643b93d31"
+    },
+    {
+      "file": "partes/Vertice-Godot-0.41.zip.part16",
+      "size": 3145716,
+      "git_blob_sha": "50f97481c2682cef1d48a62d4394b46a016edff5"
+    },
+    {
+      "file": "partes/Vertice-Godot-0.41.zip.part17",
+      "size": 3145716,
+      "git_blob_sha": "e7e6a8b25e04aab32c149800f93e38147c3708e9"
+    },
+    {
+      "file": "partes/Vertice-Godot-0.41.zip.part18",
+      "size": 3145716,
+      "git_blob_sha": "fc173074e0b60a6c277c7e58653a391e0cd20434"
+    },
+    {
+      "file": "partes/Vertice-Godot-0.41.zip.part19",
+      "size": 3145716,
+      "git_blob_sha": "ea4cf2c6536c51e78737ab0903aa68cb48728c85"
+    },
+    {
+      "file": "partes/Vertice-Godot-0.41.zip.part20",
+      "size": 3145716,
+      "git_blob_sha": "3e17c0b6d1e5bf3d3eac62ed848671c371bfd11b"
+    },
+    {
+      "file": "partes/Vertice-Godot-0.41.zip.part21",
+      "size": 3145716,
+      "git_blob_sha": "196499334d9ede09c059662a3055cd5d1558de59"
+    },
+    {
+      "file": "partes/Vertice-Godot-0.41.zip.part22",
+      "size": 3145716,
+      "git_blob_sha": "06133d348a48a1ef076754d1e2f96be09c3ae7ac"
+    },
+    {
+      "file": "partes/Vertice-Godot-0.41.zip.part23",
+      "size": 1133053,
+      "git_blob_sha": "caa4e3305b121f52919706def0b88a3a6fc26b4b"
+    }
+  ]
+}
