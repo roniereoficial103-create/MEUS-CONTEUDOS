@@ -1,0 +1,24 @@
+name: Montar MP4 V7 verificado
+on:
+  push:
+    branches: [mantenha-chama-equipe-v7]
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verificar e montar
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ ! -d .editorial-parts ]; then exit 0; fi
+          cat .editorial-parts/part-* > Mantenha-a-Chama-Acesa-Equipe-V7.mp4
+          echo '501eddf41734b0faba17830123c2e553e57f942a76d61c8684b70a122b9d8651  Mantenha-a-Chama-Acesa-Equipe-V7.mp4' | sha256sum -c -
+          git config user.name 'Editor Pro'
+          git config user.email 'editor-pro@users.noreply.github.com'
+          git rm -r .editorial-parts
+          git add Mantenha-a-Chama-Acesa-Equipe-V7.mp4
+          git commit -m 'Publicar MP4 V7 integral revisado pela equipe'
+          git push origin HEAD:mantenha-chama-equipe-v7
