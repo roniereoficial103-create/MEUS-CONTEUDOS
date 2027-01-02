@@ -1,0 +1,21 @@
+name: Assemble verified V10 delivery
+on:
+  push:
+    branches: [mantenha-chama-equipe-v10]
+    paths: ['.editorial-parts/**']
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cat .editorial-parts/part-* > Mantenha-a-Chama-Acesa-Equipe-V10.mp4
+          echo '859ed2bf7d00e68513496735d21df983e00b401a122228d42dab86774961032f  Mantenha-a-Chama-Acesa-Equipe-V10.mp4' | sha256sum -c -
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm -r .editorial-parts
+          git add Mantenha-a-Chama-Acesa-Equipe-V10.mp4
+          git commit -m 'Entrega V10 revisada (SHA256 verificado)'
+          git push origin HEAD:mantenha-chama-equipe-v10
