@@ -1,0 +1,21 @@
+name: Assemble V11 motion demonstration
+on:
+  push:
+    branches: [mantenha-chama-prova-v11]
+    paths: ['.editorial-parts/**']
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cat .editorial-parts/part-* > Mantenha-a-Chama-Acesa-Prova-Motion-V11.mp4
+          echo '346fbb515908237cc8df479a413f145e66e0a2c108bbdea8e616b9b3f9ecbdfb  Mantenha-a-Chama-Acesa-Prova-Motion-V11.mp4' | sha256sum -c -
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm -r .editorial-parts
+          git add Mantenha-a-Chama-Acesa-Prova-Motion-V11.mp4
+          git commit -m 'Prévia V11: motion V9 com tema e áudio sincronizados'
+          git push origin HEAD:mantenha-chama-prova-v11
