@@ -1,0 +1,22 @@
+name: Montar prova CGI V4
+on:
+  push:
+    branches: [conta-historias-ira-prova-v4]
+    paths: ['.editorial-parts/**']
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Montar e validar
+        run: |
+          cat .editorial-parts/part-* > Conta-Historias-Ira-Prova-CGI-V4.mp4
+          echo '0127918432c82da0906d4ae55ba7c5fe12e070bbb7952c11f166e2790e2279df  Conta-Historias-Ira-Prova-CGI-V4.mp4' | sha256sum -c -
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm -r .editorial-parts
+          git add Conta-Historias-Ira-Prova-CGI-V4.mp4
+          git commit -m 'Valida e monta MP4 V4'
+          git push
