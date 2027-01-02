@@ -1,0 +1,24 @@
+name: Montar previa V8 verificada
+on:
+  push:
+    branches: [preview-v8-tecnicas]
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verificar e montar
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ ! -d .editorial-parts ]; then exit 0; fi
+          cat .editorial-parts/part-* > Previa-V8-Tecnicas-Aplicadas.mp4
+          echo '8fe8ad8358205e028d6f5ef1c272c1ea4de36dbcbe582548d31754293f8e15c5  Previa-V8-Tecnicas-Aplicadas.mp4' | sha256sum -c -
+          git config user.name 'Editor Pro'
+          git config user.email 'editor-pro@users.noreply.github.com'
+          git rm -r .editorial-parts
+          git add Previa-V8-Tecnicas-Aplicadas.mp4
+          git commit -m 'Publicar previa V8 verificada'
+          git push origin HEAD:preview-v8-tecnicas
