@@ -1,0 +1,28 @@
+name: Montar estudos independentes V9
+on:
+  push:
+    branches: [pesquisa-especialistas-v9]
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verificar e montar
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ ! -d .editorial-parts ]; then exit 0; fi
+          cat .editorial-parts/Previa-Legendas-Referencia-V9.mp4/part-* > Previa-Legendas-Referencia-V9.mp4
+          echo '9596a61a14b3a67cc30cf493aaa614ecac1d7e3275a181dde4c94b359e034be2  Previa-Legendas-Referencia-V9.mp4' | sha256sum -c -
+          cat .editorial-parts/Estudo-Transicoes-V9.mp4/part-* > Estudo-Transicoes-V9.mp4
+          echo '28fa56366ba43708cfec50aeba42ed42533b09d93e1e7f64168e0802ad80bbd2  Estudo-Transicoes-V9.mp4' | sha256sum -c -
+          cat .editorial-parts/Estudo-Motion-V9.mp4/part-* > Estudo-Motion-V9.mp4
+          echo '7e47e3036335d72ead75415ecbe740e306a1c0e99e1e81ef939c930d7b3dfbc0  Estudo-Motion-V9.mp4' | sha256sum -c -
+          git config user.name 'Editor Pro'
+          git config user.email 'editor-pro@users.noreply.github.com'
+          git rm -r .editorial-parts
+          git add Previa-Legendas-Referencia-V9.mp4 Estudo-Transicoes-V9.mp4 Estudo-Motion-V9.mp4
+          git commit -m 'Publicar tres provas independentes V9 verificadas'
+          git push origin HEAD:pesquisa-especialistas-v9
