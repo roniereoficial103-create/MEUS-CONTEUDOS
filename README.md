@@ -1,7 +1,5 @@
-# Conta Histórias — Irã V6 (projeto editável)
+# Irã V12 — nova escalada
 
-Seis cenas nativas Blender, narração, legendas e montagem do vídeo de 45 segundos. O render ainda está em produção. Não é material publicado em rede social. Reconstituição do ZIP por concatenação dos 20 blocos, em ordem de nome, com validação SHA-256.
+Vídeo original para avaliação artística da Cíntia. 43,8s, H264, AAC stereo, 1280×720, 30fps no arquivo. Seis cenas com CGI editorial e narração sintética PT-BR. Três geos foram renderizados nativamente a 30fps; os três editoriais foram renderizados a 15fps e convertidos para 30, não 30fps nativo integral. 1.314 quadros decodificados, sem segmentos pretos pelo critério técnico. Legendas por frase, sem alinhamento palavra a palavra comprovado. Áudio medido −17,2 LUFS; sem escuta perceptual humana. SHA256 do MP4: 79faefe9606a966fc0fb22f4b595b16a237828388b72fbc9edcf9b7a05f90028.
 
-SHA-256: `9c7e9818edffaacc91ac37209a8f823fea7cbbf67dd2b35d298a2b2636f5f696`.
-
-Leia V6-LEIA-ME.md dentro do ZIP. Reexporte GLB a partir dos arquivos .blend para usar o rasterizador Three.js; código e transições estão incluídos. Verifique fontes, licenças e a situação atual da notícia antes de nova exportação. A morte de Mojtaba Khamenei permanece não confirmada no roteiro.
+Não publicado. Revalidar notícia antes de qualquer ação. V10 e V12 de referência permanecem intactos nas respectivas branches. Projeto editável em preparação.
