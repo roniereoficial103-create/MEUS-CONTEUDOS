@@ -1,0 +1,21 @@
+name: Assemble V12 motion demonstration
+on:
+  push:
+    branches: [mantenha-chama-prova-v12]
+    paths: ['.editorial-parts/**']
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cat .editorial-parts/part-* > Mantenha-a-Chama-Acesa-Prova-Motion-V12.mp4
+          echo 'f6f00a8f3010b46253334db673dbfaa9a9217830ae51ccca1c34c05494057c1d  Mantenha-a-Chama-Acesa-Prova-Motion-V12.mp4' | sha256sum -c -
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm -r .editorial-parts
+          git add Mantenha-a-Chama-Acesa-Prova-Motion-V12.mp4
+          git commit -m 'Prévia V12: rig, textura e realismo'
+          git push origin HEAD:mantenha-chama-prova-v12
