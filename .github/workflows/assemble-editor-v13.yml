@@ -1,0 +1,21 @@
+name: Assemble verified V13 delivery
+on:
+  push:
+    branches: [mantenha-chama-equipe-v13]
+    paths: ['.editorial-parts/**']
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cat .editorial-parts/part-* > Mantenha-a-Chama-Acesa-Equipe-V13.mp4
+          echo 'c8dff25d23b88cfb8373f436b445213a276b2b211b32fe1875452ec543682740  Mantenha-a-Chama-Acesa-Equipe-V13.mp4' | sha256sum -c -
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm -r .editorial-parts
+          git add Mantenha-a-Chama-Acesa-Equipe-V13.mp4
+          git commit -m 'Entrega V13 revisada (SHA256 verificado)'
+          git push origin HEAD:mantenha-chama-equipe-v13
