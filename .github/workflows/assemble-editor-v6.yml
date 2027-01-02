@@ -1,0 +1,24 @@
+name: Montar MP4 V6 verificado
+on:
+  push:
+    branches: [mantenha-chama-equipe-v6]
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verificar e montar
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ ! -d .editorial-parts ]; then exit 0; fi
+          cat .editorial-parts/part-* > Mantenha-a-Chama-Acesa-Equipe-V6.mp4
+          echo 'edb6a121d6601c8220341845715270efede1382b7279547115b70616aafa596d  Mantenha-a-Chama-Acesa-Equipe-V6.mp4' | sha256sum -c -
+          git config user.name 'Editor Pro'
+          git config user.email 'editor-pro@users.noreply.github.com'
+          git rm -r .editorial-parts
+          git add Mantenha-a-Chama-Acesa-Equipe-V6.mp4
+          git commit -m 'Publicar MP4 V6 integral revisado pela equipe'
+          git push origin HEAD:mantenha-chama-equipe-v6
