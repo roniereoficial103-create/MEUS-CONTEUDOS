@@ -1,0 +1,21 @@
+name: Assemble verified Reels V2
+on:
+  push:
+    branches: [conta-historias-ira-reels-v2]
+    paths: ['.editorial-parts/**']
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cat .editorial-parts/part-* > Conta-Historias-Ira-Reels-V2.mp4
+          echo '0aabf7a34a796a2b4cd17bd148c72c99aeeb409168295a436788676006ef1fc6  Conta-Historias-Ira-Reels-V2.mp4' | sha256sum -c -
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git rm -r .editorial-parts
+          git add Conta-Historias-Ira-Reels-V2.mp4
+          git commit -m 'Entrega Reels V2 revisada (SHA256 verificado)'
+          git push origin HEAD:conta-historias-ira-reels-v2
